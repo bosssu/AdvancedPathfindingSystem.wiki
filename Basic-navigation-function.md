@@ -2,10 +2,11 @@
 ![image](https://github.com/user-attachments/assets/3a55743c-3974-4837-8884-e1c6e5943e62)
 
 * Is Sync: Whether to turn on pathfinding.
-* Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+LMB" to instantly set the target position of * the character as the position clicked by the mouse.
+* Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+LMB" to instantly set the target position of 
+ the character as the position clicked by the mouse.
 * Is Auto Back To Idle: whether the character automatically returns to standby animation after walking.
 * Is Auto Stop Timeline: whether to automatically stop the Timeline animation that the character is playing before the character starts to walk.
-* Perfectly move matched: Whether animation and movement match perfectly.
+* Perfectly move matched: Whether animation and movement match perfectly.When this item is checked, the sliding step of the character movement will be greatly improved. But you will not be able to adjust the movement speed of the characters.
 * Is Draw Navgate Path: whether to draw the path line of the person navigating to the destination.
 * Activate the necessary control nodes: activate all the default character Controller.
 
