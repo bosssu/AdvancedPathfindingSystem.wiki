@@ -1,0 +1,12 @@
+Welcome to the AdvancedPathfindingSystem wiki!
+
+The navigation plugin is a relatively complex plugin, so I have decided to create a dedicated Wiki page to briefly explain the various functions and usage methods of the plugin. Currently, the plugin is mainly divided into three sections (potentially more in the future):
+
+![1721308163639](https://github.com/user-attachments/assets/f14d7b68-11e2-4881-9d02-4eae6049877b)
+
+
+1. Navigation Mesh Baking Component (NavMeshBuilder.cslist): In principle, this plugin utilizes the engine's built-in navigation function. Therefore, before actual navigation, the area that needs to be navigated must undergo baking. This step is dynamically executed.
+
+2. Dynamic Obstacles (DynamicObstacle.cslist): This component is primarily used to dynamically set obstacles. Characters will react in real-time to obstacles.
+
+3. Character Controller (CharacterController.cslist): This is the core component. It controls the character's navigation, movement, and action logic.
