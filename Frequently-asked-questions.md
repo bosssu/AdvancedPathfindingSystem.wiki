@@ -13,4 +13,5 @@ Try to adjust "Person Base Offset Y".
 3. After the characters arrive at their destination, they keep circling?
 
 Increase the value of "StopDistance" appropriately.
+
 ![image](https://github.com/user-attachments/assets/7dc49f27-0301-4055-8add-bd28e8620bbb)
