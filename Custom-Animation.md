@@ -2,6 +2,8 @@
 ![image](https://github.com/user-attachments/assets/61202e8d-6d2e-4156-beba-c29f90bf43f4)
 
 
+[How to Export Custom CUA Animations](https://youtu.be/K6USpmALTgU)
+
 * Choose Custom Animation Package: select the CUA containing the custom animation. You can import more than one animation preset at a time, and the imported Animation Presets will be added to "animation presets".
 
 ## How to make a custom animation package (watching video is highly recommended! ）：
