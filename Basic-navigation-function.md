@@ -1,6 +1,7 @@
 ![image](https://github.com/user-attachments/assets/c194d72a-791c-4311-bbc4-e0587d5ed41b)
 ![image](https://github.com/user-attachments/assets/3a55743c-3974-4837-8884-e1c6e5943e62)
 
+# General function
 * Is Sync: Whether to turn on pathfinding.
 * Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+LMB" to instantly set the target position of 
  the character as the position clicked by the mouse.
@@ -17,6 +18,10 @@
 * Move To Target Atom: move to the specified atomic position.
 * Stop Agent: stop navigation.
 * Reset To Begin Point: move the character to the initial position.
+
+# Automatically follow the target atom
+
+![image](https://github.com/user-attachments/assets/61cb6e53-e421-4002-bcb5-e786d00c5591)
 
 * Is Enable Track: turns on the following of the target atom.
 * Use agent remaining distance: whether the stopping distance is based on the remaining distance on the navigation path. Cancel means to directly use the linear distance between the character and the target atom on the XZ plane.
