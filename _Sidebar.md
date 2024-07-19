@@ -5,7 +5,7 @@
 5. [Dynamic obstacle](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Dynamic-obstacle)
 6. [Pathfinding Parameters](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Pathfinding-Parameters)
 7. [Highheel system](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Highheel-system)
-8. [Pathfinding Parameters](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Pathfinding-Parameters)
+8. [Node Control fade in and out](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Node-Control-fade-in-and-out)
 9. [Joint Offset&State Edit Tool](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Joint-Offset&State-Edit-Tool)
 10. [Carry&Grab Edit Tool, Align Tool](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Carry&Grab-Edit-Tool,--Align-Tool)
 11. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
