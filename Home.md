@@ -2,6 +2,8 @@ Welcome to the AdvancedPathfindingSystem wiki!
 
 [Early introduction video(some functions may be different)](https://youtu.be/aVW46rQu7dk)
 
+[Resources](https://drive.google.com/drive/folders/1SuD2q2O_yeGNlF0D4Xy0dHxSnwzR-GuO?usp=drive_link)
+
 The navigation plugin is a relatively complex plugin, so I have decided to create a dedicated Wiki page to briefly explain the various functions and usage methods of the plugin. Currently, the plugin is mainly divided into three sections (potentially more in the future):
 
 ![1721308163639](https://github.com/user-attachments/assets/f14d7b68-11e2-4881-9d02-4eae6049877b)
