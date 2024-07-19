@@ -1,5 +1,4 @@
 ![image](https://github.com/user-attachments/assets/638e9c3f-4e3a-4226-8098-3fb4d6d2f631)
-![image](https://github.com/user-attachments/assets/8807903a-69a9-4028-a098-d58311f46d03)
 
 This module allows characters to have greater flexibility during walking. You can toggle in real-time the joints of the character that you need to synchronize (this way, you can better control the character's behavior during walking, for example, you can control the character to play certain animations while walking through the use of a Timeline). Alternatively, you can adjust the offset of each joint relative to the original animation.
 
