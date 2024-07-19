@@ -2,4 +2,22 @@
 ![image](https://github.com/user-attachments/assets/61202e8d-6d2e-4156-beba-c29f90bf43f4)
 
 
-* Choose Custom Animation Package: select CUA with custom animation.
+* Choose Custom Animation Package: select the CUA containing the custom animation. You can import more than one animation preset at a time, and the imported Animation Presets will be added to "animation presets".
+
+## How to make a custom animation package (watching video is highly recommended! ）：
+1. open the Unity engine. Import animation files and TPose skeletons that match Unity humanoid bones.
+I have provided a standard skeleton here: (Actually, it only needs to match the humanoid skeleton of Unity. )
+2. Rename the imported animation. The naming rule is: PresetName|AnimationName. The AnimationName must be CustomIdle or CustomWalking (please refer to the video for details).
+
+![1721352574031](https://github.com/user-attachments/assets/acac8f75-dde8-43eb-8a33-e2a651892279)
+
+3. Set other import parameters of the animation so that it can work normally on humanoid bones (please see the video).
+
+![image](https://github.com/user-attachments/assets/3bd38c1c-405a-48c2-b2c5-84888421277b)
+
+4. Create AniamtorController, double-click it to open it, and drag all animations into it.
+5. Create a new Scene, add a GameObject, and add an Animator component on the GameObject. Set the AnimatorController created earlier to it. Then save this GameObject as the default.
+
+![1721352519240](https://github.com/user-attachments/assets/ad4702ba-ec1e-4afd-9dfd-eb5069f7bc52)
+
+6. Export this preset as CUA.
