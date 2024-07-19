@@ -4,6 +4,6 @@ Here, we mainly manage the control right of each controller of the character.
 
 To work with Timeline(Or other plug-ins that control the motion of nodes. Such as IdlePoser and so on), you need to turn on the fade-in and fade-out switch that the character controller takes over. Then you can play Timeline animation through the trigger after walking, which can realize seamless transition.
 
-Fade in: the transition from Timeline to pathfinding plug-in.
+* Fade in: the transition from Timeline to pathfinding plug-in.
 
-Fade out: transition from pathfinding plug-in to Timeline.
+* Fade out: transition from pathfinding plug-in to Timeline.
