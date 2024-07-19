@@ -8,5 +8,7 @@
 8. [Node Control fade in and out](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Node-Control-fade-in-and-out)
 9. [Joint Offset&State Edit Tool](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Joint-Offset&State-Edit-Tool)
 10. [Carry&Grab Edit Tool, Align Tool](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Carry&Grab-Edit-Tool,--Align-Tool)
-11. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
+11. [Custom Animation](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Custom-Animation)
+12. [Realize object carrying](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Realize-object-carrying)
+13. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
 
