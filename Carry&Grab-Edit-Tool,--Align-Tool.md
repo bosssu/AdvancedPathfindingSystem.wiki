@@ -1,11 +1,13 @@
 ![image](https://github.com/user-attachments/assets/5383c872-8687-4c4e-8e7d-30c8ac026f2a)
 
+[Demo Video(Create a custom anchor point)](https://youtu.be/4CHQn59k__E)
+
 # Carry&Grab Edit Tool
 
 This module is mainly used to define the reference anchor points on the characters when they carry and grab items. And the parameters of partial grasping behavior.
 You can understand it this way: characters have to grab or carry things. It is necessary to find a reference node on the character, and the position and rotation of the carried items are based on this reference node (for example, to grasp things in the right hand, we choose rHand).
 
-Auto Disable Collision: when grabbing, the collision of the grabbed atoms is automatically turned off (it will be automatically restored when it is dropped).
+* Auto Disable Collision: when grabbing, the collision of the grabbed atoms is automatically turned off (it will be automatically restored when it is dropped).
 
 * CheckRange: the distance range of the reference point when grabbing or placing items.
 
