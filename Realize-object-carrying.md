@@ -1,5 +1,7 @@
 ## How to configure the scene to realize the handling and grabbing of scene objects by characters (it is strongly recommended to watch the demonstration video).
 
+[Grab And Place Video](https://youtu.be/ccVuBhSeyus)
+
 There are three steps to configure the capture.
 1. Configuration of scene objects: 
 
