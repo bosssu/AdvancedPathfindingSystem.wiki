@@ -3,7 +3,7 @@
 
 # General function
 * Is Sync: Whether to turn on pathfinding.
-* Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+LMB" to instantly set the target position of 
+* Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button" to instantly set the target position of 
  the character as the position clicked by the mouse.
 * Is Auto Back To Idle: whether the character automatically returns to standby animation after walking.
 * Is Auto Stop Timeline: whether to automatically stop the Timeline animation that the character is playing before the character starts to walk.
