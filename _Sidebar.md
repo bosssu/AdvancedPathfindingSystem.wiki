@@ -10,5 +10,6 @@
 10. [Carry&Grab Edit Tool, Align Tool](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Carry&Grab-Edit-Tool,--Align-Tool)
 11. [Custom Animation](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Custom-Animation)
 12. [Realize object carrying](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Realize-object-carrying)
-13. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
+13. [Control characters by joystick or keyboard.](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Control-people-through-Xbox-handles-or-keyboards.)
+14. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
 
