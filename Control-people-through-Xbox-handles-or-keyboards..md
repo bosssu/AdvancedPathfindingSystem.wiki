@@ -1,5 +1,7 @@
 You can freely control the walking and interaction of characters in the scene through the Xbox handle or keyboard.
 
+[Demo video](https://youtu.be/KS-kuNXxAT0)
+
 # Character movement
 ### Key description:
 * Handle: The left joystick controls the movement direction of characters. "A": Interact with the scene and pick up objects. "B": place the object.
