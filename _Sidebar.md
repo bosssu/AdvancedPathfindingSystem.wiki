@@ -12,6 +12,7 @@
 12. [Realize object carrying](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Realize-object-carrying)
 13. [Control characters by joystick or keyboard.](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Control-people-through-Xbox-handles-or-keyboards.)
 14. [Scene interaction](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Scene-interaction)
-15. [Some suggestions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Some-suggestions)
-16. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
+15. [Distribute](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Distribute)
+16. [Some suggestions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Some-suggestions)
+17. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
 
