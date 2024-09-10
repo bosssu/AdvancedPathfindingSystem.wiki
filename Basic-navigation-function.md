@@ -14,9 +14,9 @@
 * Animation Presets: the preset of characters walking and standby animation.
 
 * Atom name: Fill in the complete uid of the target atom in the scene (ctrl+c direct copy is recommended). It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
-> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.
+> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.Otherwise, the characters will not react.
 * Point: the coordinates of the target point.
-> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.
+> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.Otherwise, the characters will not react.
 
 * Move To Target Atom: move to the specified atomic position.
 * Stop Agent: stop navigation.
