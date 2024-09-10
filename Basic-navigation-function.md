@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/c194d72a-791c-4311-bbc4-e0587d5ed41b)
-![image](https://github.com/user-attachments/assets/3a55743c-3974-4837-8884-e1c6e5943e62)
+![image](https://github.com/user-attachments/assets/8f06b9da-1339-4d96-a638-a41e99bfc75d)
 
 # General function
 * Is Sync: Whether to turn on pathfinding.
@@ -12,9 +12,12 @@
 * Activate the necessary control nodes: activate all the default character Controller.
 
 * Animation Presets: the preset of characters walking and standby animation.
-* Choose Target Point Atom: after selecting the target atom. It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
-* Refresh Scene Atom List: refreshes the atomic list in the scene.
-* Target: the coordinates of the target point.
+
+* Atom name: Fill in the complete uid of the target atom in the scene (ctrl+c direct copy is recommended). It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
+> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.
+* Point: the coordinates of the target point.
+> (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.
+
 * Move To Target Atom: move to the specified atomic position.
 * Stop Agent: stop navigation.
 * Reset To Begin Point: move the character to the initial position.
