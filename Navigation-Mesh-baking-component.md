@@ -16,6 +16,10 @@ Volume: only the objects with Mesh in the specified bounding box are included in
 Children: all the sub-objects of the atom with Mesh are included in the calculation.
 
 ***
+* Build NavMesh : Click this button to bake the navigation Mesh manually. At the same time, you can also bake it dynamically by triggering events.
+
+![image](https://github.com/user-attachments/assets/86862460-2bd0-419d-82cd-71a264397d48)
+
 
 * AgentRadius: Can be understood as the minimum width that a character can pass through. In most cases, keeping the default value is sufficient. If you want the character to pass through narrower areas, adjust this value accordingly. Conversely, increase the value if needed.
 
