@@ -11,12 +11,9 @@
 ## How to make a custom animation package (watching video is highly recommended! ）：
 1. open the Unity engine. Import animation files and TPose skeletons that match Unity humanoid bones.
 I have provided a standard skeleton here: (Actually, it only needs to match the humanoid skeleton of Unity. )
-2. Rename the imported animation. The naming rule is: "PresetName|AnimationName". AnimationName needs to configure four animations:
+2. Rename the imported animation. The naming rule is: "PresetName|AnimationName". AnimationName needs to configure two animations:
 * CustomIdle: (optional) standby animation after pathfinding.
 * CustomWalking: walking animation when finding a way.
-
-* ManualIdle: Use Joystick to control the standby animation when people move.
-* Custom_Manual_Walk: Use Joystick to control the walking animation when people move. (please refer to the video for details).
 
 ![1721352574031](https://github.com/user-attachments/assets/acac8f75-dde8-43eb-8a33-e2a651892279)
 
