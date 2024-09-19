@@ -15,6 +15,8 @@ I have provided a standard skeleton here: (Actually, it only needs to match the 
 * CustomIdle: (optional) standby animation after pathfinding.
 * CustomWalking: walking animation when finding a way.
 
+[I have provided an extra animation preset package.](https://www.patreon.com/posts/advancedpathfind-112394719?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
 ![1721352574031](https://github.com/user-attachments/assets/acac8f75-dde8-43eb-8a33-e2a651892279)
 
 3. Set other import parameters of the animation so that it can work normally on humanoid bones (please see the video).
