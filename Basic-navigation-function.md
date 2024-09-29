@@ -1,5 +1,6 @@
-![image](https://github.com/user-attachments/assets/c194d72a-791c-4311-bbc4-e0587d5ed41b)
-![image](https://github.com/user-attachments/assets/8f06b9da-1339-4d96-a638-a41e99bfc75d)
+
+![image](https://github.com/user-attachments/assets/1140de5d-e085-4958-a674-152a527f3863)
+
 
 # General function
 * Is Sync: Whether to turn on pathfinding.
@@ -7,7 +8,9 @@
  the character as the position clicked by the mouse.
 * Is Auto Back To Idle: whether the character automatically returns to standby animation after walking.
 * Is Auto Stop Timeline: whether to automatically stop the Timeline animation that the character is playing before the character starts to walk.
-* Perfectly move matched: Whether animation and movement match perfectly.When this item is checked, the sliding step of the character movement will be greatly improved. But you will not be able to adjust the movement speed of the characters.
+* Is Enable RootMotion: Whether animation and movement match perfectly(By controlling whether the animation controller in unity turns on RootMotion.).When this item is checked, the sliding step of the character movement will be greatly improved. But you will not be able to adjust the movement speed of the characters.
+![image](https://github.com/user-attachments/assets/4c2944df-1eaf-4740-b51f-be5a2c65b82c)
+
 * Is Draw Navgate Path: whether to draw the path line of the person navigating to the destination.
 * Activate the necessary control nodes: activate all the default character Controller.
 
