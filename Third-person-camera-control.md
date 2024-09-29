@@ -1,12 +1,12 @@
 
 ### This plug-in introduces a powerful and rich third-person following camera. You can choose to open it freely.
 
-![image](https://github.com/user-attachments/assets/786719d3-8b31-4938-8813-de214777f37e)
+![image](https://github.com/user-attachments/assets/665332a4-c849-4778-83b5-9a23fee89b0e)
 ![image](https://github.com/user-attachments/assets/44149a4e-14aa-431b-8e89-00c7c3197fc6)
 
 ### Parameter introduction:
 * Is Follow Camera Active: whether to turn on the third person following camera. At the same time, you can press the keyboard "E" or the Xbox360 handle "Y" to switch freely.
-* Focus Controller: the gaze point of the camera.
+* Focus Atom: the gaze point of the camera.
 * Is Follow Behind: After it is turned on, the camera will always automatically stay behind the person.
 * Look at camera: after turning on the third-person camera, whether the person automatically looks at the camera.
 
