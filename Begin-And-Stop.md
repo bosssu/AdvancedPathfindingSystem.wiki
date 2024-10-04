@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/720e6e30-5b47-444a-a2e6-487054c5a5fe)
+![image](https://github.com/user-attachments/assets/cb650af3-ff88-4d51-899e-04c1b39e810d)
 
 * Move Begin Trigger: Triggered before the character is ready to walk.
 * Move Complete Trigger: Triggered when the character arrives at the destination.
