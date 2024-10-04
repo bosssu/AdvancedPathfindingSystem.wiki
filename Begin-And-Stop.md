@@ -2,4 +2,4 @@
 
 * Move Begin Trigger: Triggered before the character is ready to walk.
 * Move Complete Trigger: Triggered when the character arrives at the destination.
-* Face To Target Atom's Forward: Whether the character is aligned with the Z axis of the target atom after arriving at the destination. This item requires you to set "Choose Target Point Atom".
+* Align Target Atom When Arrived: Whether the character is aligned with the Z axis of the target atom after arriving at the destination. This item requires you to set "Choose Target Point Atom".
