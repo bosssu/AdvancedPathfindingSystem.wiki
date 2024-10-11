@@ -2,6 +2,8 @@
 
 [Video for custom node when walking](https://youtu.be/2h6ns5trhXE)
 
+[About Presets](https://youtu.be/btBluxX2M6I)
+
 This module allows characters to have greater flexibility during walking. You can toggle in real-time the joints of the character that you need to synchronize (this way, you can better control the character's behavior during walking, for example, you can control the character to play certain animations while walking through the use of a Timeline). Alternatively, you can adjust the offset of each joint relative to the original animation.
 
 * Skeleton Scale: if your character is not of standard size, you may need to adjust this value accordingly.
