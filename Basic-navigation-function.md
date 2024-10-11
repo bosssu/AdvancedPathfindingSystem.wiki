@@ -1,5 +1,7 @@
 
-![image](https://github.com/user-attachments/assets/1140de5d-e085-4958-a674-152a527f3863)
+![image](https://github.com/user-attachments/assets/864fde88-0657-4dff-aca9-50c33e1b2b22)
+![image](https://github.com/user-attachments/assets/5bf02ca4-17ea-497c-8cfb-640629c4bdb4)
+
 
 
 # General function
@@ -7,7 +9,6 @@
 * Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button" to instantly set the target position of 
  the character as the position clicked by the mouse.
 * Is Auto Back To Idle: whether the character automatically returns to standby animation after walking.
-* Is Auto Stop Timeline: whether to automatically stop the Timeline animation that the character is playing before the character starts to walk.
 * Is Enable RootMotion: Whether animation and movement match perfectly(By controlling whether the animation controller in unity turns on RootMotion.).When this item is checked, the sliding step of the character movement will be greatly improved. But you will not be able to adjust the movement speed of the characters.
 ![image](https://github.com/user-attachments/assets/4c2944df-1eaf-4740-b51f-be5a2c65b82c)
 
