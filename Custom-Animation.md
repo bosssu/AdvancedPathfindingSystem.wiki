@@ -29,3 +29,19 @@ I have provided a standard skeleton here: (Actually, it only needs to match the 
 ![1721352519240](https://github.com/user-attachments/assets/ad4702ba-ec1e-4afd-9dfd-eb5069f7bc52)
 
 6. Export this preset as CUA.
+
+## How to use Timeline walking animation as a custom animation?
+
+1. make sure "Enable synchronization of control" is checked, and then select "Free All". After this step, the joint movements of the characters will not be synchronized when navigating. Only the main control point of the character will move.
+At this point, you can completely customize the movement of each node of the character.
+
+![image](https://github.com/user-attachments/assets/8f3a8c2c-8d45-4fab-b908-8e8acd5b08a5)
+
+2. With "Move Begin Trigger" and "Move Complete trigger", you can manually control the play and stop of the Timelime animation (walking animation) on the characters. In this way, the purpose of using Timeline animation as a custom walking animation is achieved.
+
+![image](https://github.com/user-attachments/assets/a1f3c005-258c-468b-baf2-3646c14ca03f)
+
+3. You can customize the walking speed to match your animation.
+
+![image](https://github.com/user-attachments/assets/684f6ff1-084a-43d3-8503-49cf190d64a8)
+![image](https://github.com/user-attachments/assets/6b89ebec-e01f-4cc8-af65-a56b52b12525)
