@@ -32,6 +32,8 @@ I have provided a standard skeleton here: (Actually, it only needs to match the 
 
 ## How to use Timeline walking animation as a custom animation?
 
+[Here are some free high quality walking animations with timeline](https://hub.virtamate.com/resources/commonly-used-character-walking-animation-timeline.51400/)
+
 1. make sure "Enable synchronization of control" is checked, and then select "Free All". After this step, the joint movements of the characters will not be synchronized when navigating. Only the main control point of the character will move.
 At this point, you can completely customize the movement of each node of the character.
 
