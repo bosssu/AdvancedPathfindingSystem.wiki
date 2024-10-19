@@ -5,7 +5,7 @@
 ![image](https://github.com/user-attachments/assets/44149a4e-14aa-431b-8e89-00c7c3197fc6)
 
 ### Parameter introduction:
-* Is Follow Camera Active: whether to turn on the third person following camera. At the same time, you can press the keyboard "E" or the Xbox360 handle "Y" to switch freely.
+* Is Follow Camera Active: whether to turn on the third person following camera. At the same time, you can press the keyboard "Ctrl+E" or the Xbox360 handle "Y" to switch freely.
 * Focus Atom: the gaze point of the camera.
 * Is Follow Behind: After it is turned on, the camera will always automatically stay behind the person.
 * Look at camera: after turning on the third-person camera, whether the person automatically looks at the camera.
