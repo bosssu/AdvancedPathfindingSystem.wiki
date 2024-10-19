@@ -25,6 +25,8 @@
 * Move To Target Atom: move to the specified atomic position.
 * Stop Agent: stop navigation.
 * Reset To Begin Point: move the character to the initial position.
+* Realign the skeleton to the person :
+This function is mainly used to move the navigation agent to a user-defined location (otherwise you will find that once you start synchronization, people will always be pulled back to the original agent's location). [Please watch this video to better understand its function](https://youtu.be/hajm3O51Ta4).
 
 # Automatically follow the target atom
 
