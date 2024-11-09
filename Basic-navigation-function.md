@@ -12,7 +12,9 @@
 * Is Draw Navgate Path: whether to draw the path line of the person navigating to the destination.
 * Activate the necessary control nodes: activate all the default character Controller.
 
-* Choose Custom Animation Presets: the preset of characters walking and standby animation.
+* Choose Custom Animation Presets: Load a custom animation preset package. The package is ".assetbundle".
+> [How to make a custom animation preset package](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Custom-Animation)
+* Animation Presets : Select the walking preset of the current character.When you load a custom animation preset, a new preset will be automatically added here to provide a choice.
 * Move Animation Play Speed : Adjust the playback speed of walking animation.
 * Target Atom: Fill in the complete uid of the target atom in the scene (ctrl+c direct copy is recommended). It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
 > (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.Otherwise, the characters will not react.
