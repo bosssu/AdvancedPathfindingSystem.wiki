@@ -12,7 +12,7 @@ You can freely control the walking and interaction of characters in the scene th
 * To enable the manual control function, please turn on "Is Enable".
 ### Description of other parameters:
 * Auto Align: When interacting with the scene, the direction is automatically aligned with the anchor atom.
-* Force stop timeline when start : When the character starts to move, the Timeline playback on the current character is forcibly turned off.
+* Force stop timeline when start : When the character starts to move, the Timeline playback on the current character is forcibly turned off(If you need to deal with some logic of Timeline at the same time when you walk, please carefully consider whether to turn it on or not.).
 * Call start/end trigger : Whether to call the trigger at the start or end.
 * Close Invisible Colliders: Because of some atoms (such as empty atoms), it will have an invisible collider. This will interfere with the walking of the characters. When this switch is turned on, these invisible colliders in the scene will be turned off.
 * Reverse y-axis: reverses the movement of the character's y-axis.
