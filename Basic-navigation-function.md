@@ -1,23 +1,20 @@
 
-![image](https://github.com/user-attachments/assets/864fde88-0657-4dff-aca9-50c33e1b2b22)
-![image](https://github.com/user-attachments/assets/5bf02ca4-17ea-497c-8cfb-640629c4bdb4)
+![image](https://github.com/user-attachments/assets/b2421d91-f639-4d70-b2e6-be7aacdc8aa2)
+![image](https://github.com/user-attachments/assets/6cd7c74f-5e9b-4790-8e41-4fa48b5135b4)
 
 
 
 # General function
 * Is Sync: Whether to turn on pathfinding.
-* Turn on debugging function: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button" to instantly set the target position of 
+* Is Debug: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button" to instantly set the target position of 
  the character as the position clicked by the mouse.
-* Is Auto Back To Idle: whether the character automatically returns to standby animation after walking.
-* Is Enable RootMotion: Whether animation and movement match perfectly(By controlling whether the animation controller in unity turns on RootMotion.).When this item is checked, the sliding step of the character movement will be greatly improved. But you will not be able to adjust the movement speed of the characters.
-![image](https://github.com/user-attachments/assets/4c2944df-1eaf-4740-b51f-be5a2c65b82c)
-
+* Is Auto Back To Idle: whether the character automatically returns to standby animation after walking. 
 * Is Draw Navgate Path: whether to draw the path line of the person navigating to the destination.
 * Activate the necessary control nodes: activate all the default character Controller.
 
-* Animation Presets: the preset of characters walking and standby animation.
-
-* Atom name: Fill in the complete uid of the target atom in the scene (ctrl+c direct copy is recommended). It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
+* Choose Custom Animation Presets: the preset of characters walking and standby animation.
+* Move Animation Play Speed : Adjust the playback speed of walking animation.
+* Target Atom: Fill in the complete uid of the target atom in the scene (ctrl+c direct copy is recommended). It is possible to realize that the character moves to the position of the atom and automatically follows the atom.
 > (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.Otherwise, the characters will not react.
 * Point: the coordinates of the target point.
 > (Important)If you need people to move to the target atom or target coordinates, you should not only set the atom name or coordinates. You also need to call "Start Move”Action to make the characters start moving.Otherwise, the characters will not react.
