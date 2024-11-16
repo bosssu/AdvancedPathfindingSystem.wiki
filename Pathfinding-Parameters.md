@@ -1,5 +1,7 @@
 
-![image](https://github.com/user-attachments/assets/ba682e02-442a-4e2c-978a-a0443c52228f)
+![image](https://github.com/user-attachments/assets/b4f7f1d4-0c5a-486a-9ad3-7632c435e90b)
+![image](https://github.com/user-attachments/assets/b7a8e0df-2cbd-40b1-ba11-33be4f994b27)
+
 
 Here are mainly some controls on the movement of characters.
 
@@ -11,5 +13,8 @@ Here are mainly some controls on the movement of characters.
 * Rotate Speed: the maximum rotation speed of a character when walking(Only valid when "Custom navigation speed" is not checked.).
 * Max Speed: the maximum speed when a character walks (this item is invalid when "Custom navigation mode" is checked).
 * Acceleration: the acceleration of a person walking(Only valid when "Custom navigation speed" is checked.).
+* Deceleration: the deceleration of a person walking(Only valid when "Custom navigation speed" is checked.).
+* AlignmentRotationSmoothing : Align smoothing(Only valid when "Custom navigation speed" is checked.).
+* StartMoveAngleThrehold: Character will start moving when angle is lower than this(Only valid when "Custom navigation speed" is checked.).
 * Approach distance: the smoothness of the speed reduction when approaching the destination(Only valid when "Custom navigation speed" is not checked.).
 * StopDistance: how far is the character from the target position to stop (straight line distance in xz plane).
