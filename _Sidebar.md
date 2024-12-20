@@ -14,7 +14,8 @@
 14. [Third person camera control](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Third-person-camera-control)
 15. [Passenger mode](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Passenger-mode)
 16. [Scene interaction](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Scene-interaction)
-17. [Distribute](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Distribute)
-18. [Some suggestions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Some-suggestions)
-19. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
+17. [Pathfinding of ordinary atoms](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Pathfinding-of-ordinary-atoms)
+18. [Distribute](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Distribute)
+19. [Some suggestions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Some-suggestions)
+20. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
 
