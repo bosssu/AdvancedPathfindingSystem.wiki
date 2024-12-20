@@ -6,3 +6,5 @@
 * Is RealTime : is it affect the pathfinding Mesh in real time.
 * CenterX/Y/Z : The center point of the obstacle (relative to the atom).
 * Obstacle Size X/Y/Z : Size of obstacles.
+
+> This component is valid for both pathfinding and JoystickControl.
