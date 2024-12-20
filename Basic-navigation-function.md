@@ -6,7 +6,7 @@
 
 # General function
 * Is Sync: Whether to turn on pathfinding.
-* Is Debug: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button" to instantly set the target position of 
+* Is Debug: whether to turn on the debugging option, after turning on, you can press "Alt+Middle mouse button(_For ordinary atoms, the shortcut key is Ctrl+Middle mouse button._)" to instantly set the target position of 
  the character as the position clicked by the mouse.
 * Is Auto Back To Idle: whether the character automatically returns to standby animation after walking. 
 * Is Draw Navgate Path: whether to draw the path line of the person navigating to the destination.
