@@ -2,6 +2,8 @@ You can freely control the walking and interaction of characters in the scene th
 
 [Demo video](https://youtu.be/KS-kuNXxAT0)
 
+> If you want to avoid characters accidentally crossing or jumping on scene objects. Please use the [DynamicObstacle Component](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Dynamic-obstacle) to optimize the scene.
+
 # Character movement
 ### Key description:
 * Handle: The left joystick controls the movement direction of characters. "A": Interact with the scene and pick up objects. "B": place the object.
