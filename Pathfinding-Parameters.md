@@ -1,6 +1,8 @@
 
 ![image](https://github.com/user-attachments/assets/b4f7f1d4-0c5a-486a-9ad3-7632c435e90b)
 ![image](https://github.com/user-attachments/assets/b7a8e0df-2cbd-40b1-ba11-33be4f994b27)
+![1749196964432](https://github.com/user-attachments/assets/816db763-1da1-4d6d-8051-f32da90f7ba6)
+
 
 
 Here are mainly some controls on the movement of characters.
@@ -18,3 +20,7 @@ Here are mainly some controls on the movement of characters.
 * StartMoveAngleThrehold: Character will start moving when angle is lower than this(Only valid when "Custom navigation speed" is checked.).
 * Approach distance: the smoothness of the speed reduction when approaching the destination(Only valid when "Custom navigation speed" is not checked.).
 * StopDistance: how far is the character from the target position to stop (straight line distance in xz plane).
+* UphillSpeedScale : When going uphill, the walking speed multiplier.
+* DownhillSpeedScale : When going downhill, the walking speed multiplier.
+* UpHillAngleThrehold : Judging as the angle of uphill.
+* DownHillAngleThrehold : Angle judged as downhill.
