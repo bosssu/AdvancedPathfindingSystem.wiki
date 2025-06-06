@@ -20,6 +20,9 @@ Children: all the sub-objects of the atom with Mesh are included in the calculat
 
 ![image](https://github.com/user-attachments/assets/86862460-2bd0-419d-82cd-71a264397d48)
 
+* VoxelSize : The smaller the baking, the finer the baking, but the longer the baking time.
+
+* TileSize : The smaller the baking, the finer the baking, but the longer the baking time.
 
 * AgentRadius: Can be understood as the minimum width that a character can pass through. In most cases, keeping the default value is sufficient. If you want the character to pass through narrower areas, adjust this value accordingly. Conversely, increase the value if needed.
 
