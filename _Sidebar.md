@@ -18,4 +18,5 @@
 18. [Distribute](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Distribute)
 19. [Some suggestions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Some-suggestions)
 20. [Frequently asked questions](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Frequently-asked-questions)
+21. [Uphill and Downhill](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/UpHill-And-DownHill)
 
