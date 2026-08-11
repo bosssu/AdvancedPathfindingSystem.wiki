@@ -21,3 +21,4 @@
 21. [Uphill and Downhill](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/UpHill-And-DownHill)
 22. [Follow and Escape](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Follow-and-Escape)
 23. [IK](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/IK)
+24. [Waypoint Path](https://github.com/bosssu/AdvancedPathfindingSystem/wiki/Waypoint-Path)
