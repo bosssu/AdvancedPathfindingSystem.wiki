@@ -1,3 +1,4 @@
+
 # Waypoint Path (Path Library / Director)
 
 Plugin file: **`WaypointPath.cslist`**
@@ -20,6 +21,8 @@ Routes are saved with the scene via **`RoutesJson`** (Full store). You do not ne
 
 ## Runtime / Gizmos
 
+<img width="268" height="253" alt="image" src="https://github.com/user-attachments/assets/97ce0452-d0a9-4b8e-89c0-9815fdfe1c50" />
+
 * **Is Active**: Master switch. Turn this on before patrol or pick mode. When off, the plugin is idle.
 * **Debug Log**: Extra SuperController log messages for troubleshooting (start, complete, chain, validate, etc.).
 * **Draw Path Gizmos**: Draw the route polyline / waypoint markers in the scene.
@@ -41,6 +44,8 @@ Routes are saved with the scene via **`RoutesJson`** (Full store). You do not ne
 
 ## Route library
 
+<img width="267" height="268" alt="image" src="https://github.com/user-attachments/assets/c3293975-5926-4b17-84e7-4a7e98cf3750" />
+
 One plugin holds a **library of named routes**. Each route has its own waypoint list, path mode, and optional next-route link.
 
 * **Edit Route**: Which route you are editing (and usually starting with **Start Patrol**).
@@ -55,6 +60,8 @@ Switching **Edit Route** flushes the current working list into the library and l
 ---
 
 ## Path settings / chain
+
+<img width="274" height="363" alt="image" src="https://github.com/user-attachments/assets/579a2f9f-3e87-4ab2-8342-30a39f309f85" />
 
 These settings belong to the **current edit route** (saved per route in `RoutesJson`).
 
@@ -77,6 +84,8 @@ These settings belong to the **current edit route** (saved per route in `RoutesJ
 
 ## Patrol control
 
+<img width="263" height="241" alt="image" src="https://github.com/user-attachments/assets/2002c622-e19a-40c4-8554-f317b720770e" />
+
 * **Start Patrol (Current Route)**: Begin following the **Edit Route** (or the route selected for play) from the start of its playable waypoints.
 * **Stop**: Stop patrol and clear the active move.
 * **Pause** / **Resume**: Pause and resume the current patrol.
@@ -89,6 +98,9 @@ Requires **Is Active**, a valid **Agent Atom**, and at least one non-skipped way
 
 ## Waypoint edit
 
+<img width="359" height="540" alt="image" src="https://github.com/user-attachments/assets/d0f79efb-e44c-4bab-9bd5-d6a2e18aab62" />
+
+
 ### Pick mode (desktop)
 
 * **Pick Mode (Desktop Only)**: Enable scene picking (VR is not supported for this mode).
@@ -97,6 +109,9 @@ Requires **Is Active**, a valid **Agent Atom**, and at least one non-skipped way
 * Clicking on UI does not place points. **Is Active** must be on.
 
 ### Point fields
+
+<img width="376" height="503" alt="image" src="https://github.com/user-attachments/assets/9a27a286-1c09-43a5-b78e-6234d6e5662b" />
+
 
 * **Edit Waypoint Index**: Select which point you are editing.
 * **Waypoint Type**: **Position** (world `x,y,z`) or **Atom** (follow that atom’s transform as the goal).
@@ -122,6 +137,9 @@ Requires **Is Active**, a valid **Agent Atom**, and at least one non-skipped way
 ---
 
 ## Event triggers
+
+<img width="284" height="212" alt="image" src="https://github.com/user-attachments/assets/2358e25f-8c2a-4923-8c06-737132c4c7b2" />
+
 
 Configure VaM-style event triggers (same idea as other plugins):
 
